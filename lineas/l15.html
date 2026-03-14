@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LINEA 15 - Horarios COLE</title>
+<style>
+:root {
+  --azul:#2A41C5; --bg:#F3F6FB; --line:#D7DFF7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#1f2f78}
+.top{background:#fff;border-bottom:1px solid #d8e1f7;padding:14px 16px;position:sticky;top:0;z-index:20}
+.top-inner{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.top img{height:48px;width:auto;display:block}
+.top .right{justify-self:end}
+h1{margin:0;text-align:center;color:var(--azul);font-size:clamp(24px,4vw,34px)}
+.wrap{max-width:1500px;margin:0 auto;padding:18px 14px 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:12px;border:2px solid var(--azul);background:#fff;color:var(--azul);text-decoration:none;font-weight:700}
+.card{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(31,54,138,.08);overflow:hidden}
+.table-scroll{overflow:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;min-width:1200px;width:100%}
+thead th{position:sticky;top:0;background:var(--azul);color:#fff;font-size:14px;line-height:1.15;padding:12px 8px;border:1px solid #8fa0ea;text-align:center}
+tbody td{font-size:18px;padding:10px 8px;border:1px solid var(--line);text-align:center;white-space:nowrap}
+.to-top{position:fixed;right:16px;bottom:16px;background:var(--azul);color:#fff;text-decoration:none;border-radius:999px;padding:12px 14px;font-weight:700;box-shadow:0 4px 12px rgba(31,54,138,.22)}
+@media (max-width: 700px) {
+  .top-inner{grid-template-columns:1fr;justify-items:center}
+  .top .right{justify-self:center}
+  .top img{height:42px}
+  thead th{font-size:13px;padding:10px 8px}
+  tbody td{font-size:19px;padding:11px 8px}
+}
+</style>
+</head>
+<body>
+<a id="arriba"></a>
+<header class="top">
+  <div class="top-inner">
+    <img src="../assets/muni.png" alt="Neuquén Capital">
+    <h1>LINEA 15</h1>
+    <img class="right" src="../assets/cole.png" alt="COLE">
+  </div>
+</header>
+<main class="wrap">
+  <div class="actions">
+    <a class="btn" href="../index.html">Volver</a>
+  </div>
+  <div class="card">
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Pto de inicio: Costanera rio Limay y Obrero Argentino</th><th>T. Del Fuego Y Mitre</th><th>Chrestia Y Roca</th><th>Catriel Y Abraham</th><th>Ñancu Y Molle</th><th>Catriel Y Abraham</th><th>Chrestia Y Roca</th><th>T. Del Fuego Y Mitre</th><th>Fin de recorrido: Costanera Rio Limay y Obrero Argentino</th></tr></thead>
+        <tbody>
+        <tr><td></td><td>00:20</td><td>00:10</td><td>00:10</td><td>00:11</td><td>00:14</td><td>00:10</td><td>00:10</td><td>00:20</td></tr>
+<tr><td>05:00</td><td>05:20</td><td>05:30</td><td>05:40</td><td>05:51</td><td>06:03</td><td>06:13</td><td>06:23</td><td>06:43</td></tr>
+<tr><td>05:29</td><td>05:49</td><td>05:59</td><td>06:09</td><td>06:20</td><td>06:34</td><td>06:44</td><td>06:54</td><td>07:14</td></tr>
+<tr><td>05:58</td><td>06:18</td><td>06:28</td><td>06:38</td><td>06:49</td><td>07:03</td><td>07:13</td><td>07:23</td><td>07:43</td></tr>
+<tr><td>06:26</td><td>06:46</td><td>06:56</td><td>07:06</td><td>07:17</td><td>07:31</td><td>07:41</td><td>07:51</td><td>08:11</td></tr>
+<tr><td>06:55</td><td>07:15</td><td>07:25</td><td>07:35</td><td>07:46</td><td>08:00</td><td>08:10</td><td>08:20</td><td>08:40</td></tr>
+<tr><td>07:18</td><td>07:38</td><td>07:48</td><td>07:58</td><td>08:09</td><td>08:23</td><td>08:33</td><td>08:43</td><td>09:03</td></tr>
+<tr><td>07:41</td><td>08:01</td><td>08:11</td><td>08:21</td><td>08:32</td><td>08:46</td><td>08:56</td><td>09:06</td><td>09:26</td></tr>
+<tr><td>08:04</td><td>08:24</td><td>08:34</td><td>08:44</td><td>08:55</td><td>09:09</td><td>09:19</td><td>09:29</td><td>09:49</td></tr>
+<tr><td>08:27</td><td>08:47</td><td>08:57</td><td>09:07</td><td>09:18</td><td>09:32</td><td>09:42</td><td>09:52</td><td>10:12</td></tr>
+<tr><td>08:50</td><td>09:10</td><td>09:20</td><td>09:30</td><td>09:41</td><td>09:55</td><td>10:05</td><td>10:15</td><td>10:35</td></tr>
+<tr><td>09:13</td><td>09:33</td><td>09:43</td><td>09:53</td><td>10:04</td><td>10:18</td><td>10:28</td><td>10:38</td><td>10:58</td></tr>
+<tr><td>09:36</td><td>09:56</td><td>10:06</td><td>10:16</td><td>10:27</td><td>10:41</td><td>10:51</td><td>11:01</td><td>11:21</td></tr>
+<tr><td>09:59</td><td>10:19</td><td>10:29</td><td>10:39</td><td>10:50</td><td>11:04</td><td>11:14</td><td>11:24</td><td>11:44</td></tr>
+<tr><td>10:22</td><td>10:42</td><td>10:52</td><td>11:02</td><td>11:13</td><td>11:27</td><td>11:37</td><td>11:47</td><td>12:07</td></tr>
+<tr><td>10:45</td><td>11:05</td><td>11:15</td><td>11:25</td><td>11:36</td><td>11:50</td><td>12:00</td><td>12:10</td><td>12:30</td></tr>
+<tr><td>11:08</td><td>11:28</td><td>11:38</td><td>11:48</td><td>11:59</td><td>12:13</td><td>12:23</td><td>12:33</td><td>12:53</td></tr>
+<tr><td>11:37</td><td>11:57</td><td>12:07</td><td>12:17</td><td>12:28</td><td>12:42</td><td>12:52</td><td>13:02</td><td>13:22</td></tr>
+<tr><td>12:06</td><td>12:26</td><td>12:36</td><td>12:46</td><td>12:57</td><td>13:11</td><td>13:21</td><td>13:31</td><td>13:51</td></tr>
+<tr><td>12:34</td><td>12:54</td><td>13:04</td><td>13:14</td><td>13:25</td><td>13:39</td><td>13:49</td><td>13:59</td><td>14:19</td></tr>
+<tr><td>13:03</td><td>13:23</td><td>13:33</td><td>13:43</td><td>13:54</td><td>14:08</td><td>14:18</td><td>14:28</td><td>14:48</td></tr>
+<tr><td>13:32</td><td>13:52</td><td>14:02</td><td>14:12</td><td>14:23</td><td>14:37</td><td>14:47</td><td>14:57</td><td>15:17</td></tr>
+<tr><td>14:01</td><td>14:20</td><td>14:30</td><td>14:40</td><td>14:52</td><td>15:06</td><td>15:16</td><td>15:26</td><td>15:46</td></tr>
+<tr><td>14:29</td><td>14:49</td><td>14:59</td><td>15:09</td><td>15:20</td><td>15:34</td><td>15:44</td><td>15:54</td><td>16:14</td></tr>
+<tr><td>14:58</td><td>15:18</td><td>15:28</td><td>15:38</td><td>15:49</td><td>16:03</td><td>16:13</td><td>16:23</td><td>16:43</td></tr>
+<tr><td>15:21</td><td>15:41</td><td>15:51</td><td>16:01</td><td>16:12</td><td>16:26</td><td>16:36</td><td>16:46</td><td>17:06</td></tr>
+<tr><td>15:44</td><td>16:04</td><td>16:14</td><td>16:24</td><td>16:35</td><td>16:49</td><td>16:59</td><td>17:09</td><td>17:29</td></tr>
+<tr><td>16:07</td><td>16:27</td><td>16:37</td><td>16:47</td><td>16:58</td><td>17:12</td><td>17:22</td><td>17:32</td><td>17:52</td></tr>
+<tr><td>16:30</td><td>16:50</td><td>17:00</td><td>17:10</td><td>17:21</td><td>17:35</td><td>17:45</td><td>17:55</td><td>18:15</td></tr>
+<tr><td>16:53</td><td>17:13</td><td>17:23</td><td>17:33</td><td>17:44</td><td>17:58</td><td>18:08</td><td>18:18</td><td>18:38</td></tr>
+<tr><td>17:16</td><td>17:36</td><td>17:46</td><td>17:56</td><td>18:07</td><td>18:21</td><td>18:31</td><td>18:41</td><td>19:01</td></tr>
+<tr><td>17:39</td><td>17:59</td><td>18:09</td><td>18:19</td><td>18:30</td><td>18:44</td><td>18:54</td><td>19:04</td><td>19:24</td></tr>
+<tr><td>18:02</td><td>18:22</td><td>18:32</td><td>18:42</td><td>18:53</td><td>19:07</td><td>19:17</td><td>19:27</td><td>19:47</td></tr>
+<tr><td>18:25</td><td>18:45</td><td>18:55</td><td>19:05</td><td>19:16</td><td>19:30</td><td>19:40</td><td>19:50</td><td>20:10</td></tr>
+<tr><td>18:48</td><td>19:08</td><td>19:18</td><td>19:28</td><td>19:39</td><td>19:53</td><td>20:03</td><td>20:13</td><td>20:33</td></tr>
+<tr><td>19:11</td><td>19:31</td><td>19:41</td><td>19:51</td><td>20:02</td><td>20:16</td><td>20:26</td><td>20:36</td><td>20:56</td></tr>
+<tr><td>19:34</td><td>19:54</td><td>20:04</td><td>20:14</td><td>20:25</td><td>20:39</td><td>20:49</td><td>20:59</td><td>21:19</td></tr>
+<tr><td>19:57</td><td>20:17</td><td>20:27</td><td>20:37</td><td>20:48</td><td>21:02</td><td>21:12</td><td>21:22</td><td>21:42</td></tr>
+<tr><td>20:20</td><td>20:40</td><td>20:50</td><td>21:00</td><td>21:11</td><td>21:25</td><td>21:35</td><td>21:45</td><td>22:05</td></tr>
+<tr><td>20:43</td><td>21:03</td><td>21:13</td><td>21:23</td><td>21:34</td><td>21:48</td><td>21:58</td><td>22:08</td><td>22:28</td></tr>
+<tr><td>21:06</td><td>21:26</td><td>21:36</td><td>21:46</td><td>21:57</td><td>22:11</td><td>22:21</td><td>22:31</td><td>22:51</td></tr>
+<tr><td>21:29</td><td>21:49</td><td>21:59</td><td>22:09</td><td>22:20</td><td>22:34</td><td>22:44</td><td>22:54</td><td>23:14</td></tr>
+<tr><td>21:52</td><td>22:12</td><td>22:22</td><td>22:32</td><td>22:43</td><td>22:57</td><td>23:07</td><td>23:17</td><td>23:37</td></tr>
+<tr><td>22:15</td><td>22:35</td><td>22:45</td><td>22:55</td><td>23:06</td><td>23:18</td><td>23:28</td><td>23:38</td><td>23:58</td></tr>
+<tr><td>22:38</td><td>22:58</td><td>23:08</td><td>23:18</td><td>23:29</td><td>23:41</td><td>23:51</td><td>00:01</td><td>00:21</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<a class="to-top" href="#arriba">↑</a>
+</body>
+</html>
